@@ -1,0 +1,8 @@
+{
+  "name": "MediCommand AI",
+  "description": "AI-powered hospital management command center with six coordinated rule-based AI agents for patient flow, beds, staff, demand forecasting, and operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
